@@ -45,12 +45,6 @@ namespace AForge.WindowsForms
             recognitionFrame?.Dispose();
             recognitionFrame = frame;
             frameRejection = frame == null ? status : null;
-            if (frame == null)
-            {
-                recognitionVersion++;
-                recognitionNotice = null;
-                recognitionView?.ClearResult(RecognitionBlocker());
-            }
             UpdateRecognitionControls();
         }
 

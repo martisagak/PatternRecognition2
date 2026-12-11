@@ -77,6 +77,7 @@ namespace AForge.WindowsForms
         private void InvalidateCurrentSample()
         {
             Interlocked.Increment(ref sampleVersion);
+            recognitionVersion++;
             currentSample = null;
             UpdateDatasetControls();
             SetRecognitionFrame(null, null);
